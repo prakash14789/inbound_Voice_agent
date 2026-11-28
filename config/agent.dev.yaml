@@ -1,0 +1,39 @@
+stt:
+  provider: fake_stt
+  model: fake-stt-v1
+  mode: codemix
+  vocab_file: vocab/domain_terms.txt
+
+tts:
+  provider: fake_tts
+  model: fake-tts-v1
+  speaker_id: fake-speaker
+  language: en
+  sample_rate: 8000
+  pace: 1.0
+  pitch: 0.0
+  loudness: 1.0
+
+turn:
+  detector: fake_turn
+  silence_ms: 500
+  min_words_to_interrupt: 1
+  backchannel_list: vocab/backchannels.txt
+  resume_after_false_alarm_ms: 1500
+
+llm:
+  provider: fake_llm
+  model: fake-llm-v1
+  max_tokens: 120
+  temperature: 0.1
+
+retrieval:
+  facts_db: memory
+  min_score: 0.65
+
+guard:
+  numeric_check: true
+  max_regenerations: 1
+
+transport:
+  provider: file_replay
