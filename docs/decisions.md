@@ -71,3 +71,9 @@ How to use: one entry per decision. Never edit an old entry; add a new one and m
 ### D-013: Facts database
 - Candidates: MongoDB Atlas or PostgreSQL.
 - Decide by: what already holds the data, and whether exact lookups by date are easy.
+
+### D-016: STT port gained end_audio()
+- Date: 2026-11-30
+- Status: Decided
+- Decision: STT port gained `end_audio()`: needed to finalize file replays and tests; each vendor adapter maps it to its own finalize message.
+- Why: streaming WebSocket STT providers wait for an explicit finalize/end signal before closing the result stream after pre-recorded audio finishes.

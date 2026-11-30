@@ -1,0 +1,86 @@
+{
+  "provider": "sarvam_saaras",
+  "model": "saaras:v4",
+  "mode": "translit",
+  "auto_lang": false,
+  "timestamp": "2026-11-30T08:31:23.816662+00:00",
+  "overall_wer": 0.0,
+  "domain_terms_total": 0,
+  "domain_terms_missed": 0,
+  "domain_term_error_rate": 0.0,
+  "per_language": {
+    "hinglish": {
+      "clips": 3,
+      "scored_clips": 0,
+      "wer": null,
+      "script_mismatches": 0,
+      "domain_terms_total": 0,
+      "domain_terms_missed": 0,
+      "domain_term_error_rate": 0.0,
+      "avg_first_partial_ms": 1723.4,
+      "avg_final_ms": 31069.96
+    }
+  },
+  "clips": [
+    {
+      "clip_id": "hinglish_01",
+      "language": "hinglish",
+      "duration_s": 63.07,
+      "qualitative": true,
+      "audio_path": "data/testsets/hinglish/hinglish_01.wav",
+      "reference": "Hello assalamu alaikum. Sir namaste sir, Swargaseema office se baat kar rahi hoon sir. Kahan se baat kar rahe? Swargaseema office se, ye toh Shadnagar ke liye. Baat kariye, assalamu alaikum. Hello madam namaste madam. Sir toh hamara baat hua madam khali zameen ke baare mein Shadnagar ke paas, kuch interested hain madam site visit karne ke liye? Amount kya hai uska? Madam abhi toh 150 square yards hai toh aapko 18 lakhs padega madam. Abhi toh offer chal rahi hai madam, ek gaz pe 500 discount de rahe hain madam, year ending offer, toh aapko 1 lakh tak ka discount aata hai madam. Nahi madam amount bahut zyada hai na. Matlab aap kitne budget mein dekh rahe hain madam? Nahi, bahut kam hai budget hamara. Matlab 10 to 15 lakhs mein dekh rahe hain madam? Nahi aur kam mein hai ma'am budget, itna toh nahi hai ji. Achha theek hai madam, kuch plans hai toh call back kar doongi madam. Okay theek hai, thank you ma'am.",
+      "hypothesis": "Hello, hello, Assalam Walekum sir. Namaste sir, Swargasima office se baat kar rahe hain sir. Kahan se baat kar rahe hain? Swargasima office se. Ye toh Shahnagar ke liye. Achha, baat kariye, baat kariye. Assalam walekum. Hello madam, namaste madam. Ji ji sir, toh humse baat hua madam khaali zameen baare mein Shadnagar ke paas. Kuch interested hai madam site visit karne ke liye? Amount kya hai aapka? A Madam, abhi toh one fifty square yards hai, toh aap.",
+      "script": "Roman",
+      "swargaseema": "Yes (Swargasima)",
+      "detected_language": "hinglish",
+      "detected_languages": [
+        "hinglish"
+      ],
+      "wer": null,
+      "script_mismatch": null,
+      "first_partial_ms": 1571.35,
+      "final_ms": 30987.7,
+      "error": null
+    },
+    {
+      "clip_id": "hinglish_02",
+      "language": "hinglish",
+      "duration_s": 156.31,
+      "qualitative": true,
+      "audio_path": "data/testsets/hinglish/hinglish_02.wav",
+      "reference": "Hello ji namaste ji, Swargaseema office se baat kar rahi hoon. Baad mein ham toh call pe baat kiya tha na WhatsApp pe details bhej diya. Ek minute baat kariye madam zara. Assalamu alaikum, hello madam namaste madam. Maine sir se baat kiya tha madam pehle open plot ke liye, details bhi WhatsApp pe bhej diya, sir toh site visit plan kare toh bole. Weekend hai na madam abhi, toh kuch plans hai madam site visit karne ke? Kahan pe hai ye? Madam ye toh Shadnagar ke paas madam, Shadnagar se 20 kilometer aata hai madam. Achha Shadnagar se 20 kilometer, toh aabadi kuch hai wahan pe? Nahi samajh ke aayi madam. Matlab develop ho raha wahan pe? Haan madam ho gaya, 90% development ho gaya madam abhi venture pe. Aapko around mein compound wall bhi aa gaya, entrance gate hai, 24 by 7 security guard milte, venture pe aapko BT roads bhi daal diya 33, 40 and 60 BT roads entrance mein hai, avenue plantations bhi ho gaya, solar system lights bhi ho gaya, footpath tiles poora ho gaya madam 90% of development. Aap abhi plots buy kare toh future mein aapko achha rates bhi aate madam, 100% clear title hai madam. Kab jaana hai madam? Aapka interest hai toh kal plan karte madam Saturday, kyunki LRS aur customers bhi aate madam weekend pe na. Toh iska amount kya hai madam? Ji abhi toh ek hi gaz 11900 hai madam, 166 square yards se milte madam gaz toh woh aapko 19 lakhs 83000 padega madam abhi. Theek hai main baat karke dekhoongi phir aapko bolti hoon. Haan theek hai madam, kal aapko planning hai toh confirm karo madam shaam ke liye, thank you.",
+      "hypothesis": "Hello. Hello ji, namaste ji. Swargseema office se baat kar rahi hoon. Ji ji, baad mein hum toh call pe baat kiya tha na ji, WhatsApp pe nahi. Ek ek minute baat kariye madam zara. Haan ji haan. Changa hai. Haan Madam, Namaste Madam. Mere sir se baat kiya tha Madam pehle, matlab open plot ke liye. Details bhi WhatsApp mein de diya sir, toh saade se plan.",
+      "script": "Roman",
+      "swargaseema": "No",
+      "detected_language": "hinglish",
+      "detected_languages": [
+        "hinglish"
+      ],
+      "wer": null,
+      "script_mismatch": null,
+      "first_partial_ms": 1642.86,
+      "final_ms": 31079.01,
+      "error": null
+    },
+    {
+      "clip_id": "hinglish_03",
+      "language": "hinglish",
+      "duration_s": 178.13,
+      "qualitative": true,
+      "audio_path": "data/testsets/hinglish/hinglish_03.wav",
+      "reference": "Hello madam, ye kidhar ke aas paas hai madam? Actually ye Bangalore highway pe hai ma'am, Shadnagar cross karne ke baad Balanagar junction se right lena ma'am, Thirumalapur area mein hai project. Balanagar? Ji Balanagar, aap kahan se bol rahi hain ma'am? LB Nagar se. Ye Outer Ring Road hai na ma'am Shamshabad ke paas, Shamshabad Outer Ring Road se exit number 16 leke Bangalore highway pe jaana ma'am, Shadnagar cross karte hi Balanagar junction se right lane pe Thirumalapur area mein hai ma'am project. Yahan se kitna doori hai? Shamshabad se toh 50 kilometers rahega ma'am, airport se 50 kilometer rahega. Ye 78 acres venture hai ma'am, fully gated community venture, isme na hum Breathing is my Birthright concept se villas construct kar rahe hain ma'am, jisme ki 33% construction ke liye denge baaki 67% mein hum plantations denge ma'am, vegetables, fruits, flower plantations rahenge, compound wall rahega, spacious house bhi rahega, open kitchen hall one bedroom attached washroom rahega aur saari facilities water connection, electricity, underground drainage system, avenue plantations, BT roads ye saare rahenge aur amenities bhi hum bahut saare develop kar rahe hain ma'am. Rate kya hai iska? Per square yard plot ka price ma'am 11900 west facing ke liye, east facing 12900 ma'am. Aur year end offer bhi chal raha hai 500 discount rahega aapko per square yard. Aap normally kitne square yard mein plan kar rahe hain ma'am? 200. 200 ka around 23 lakhs padega ma'am. Theek hai main baat karke ghar mein dekhti hoon poochti hoon. Okay aapka naam? Sushma. Sushma ma'am mera naam Rehana hai ma'am, WhatsApp pe kuch details share karungi, pricing aur villas ka photo bhejungi, agar koi doubts hai toh call back karein ma'am, thank you.",
+      "hypothesis": "Hello. Haan. Madam. Yeh kahan class hai Madam? Actually yeh Bangalore highway pe hai Ma'am. Shadnagar cross karne ke baad Balanagar junction se right lena Ma'am. Tirumalapur area mein hai project. Balanagar ji, Balanagar. Aap kahan se bol rahi hain Ma'am? LB Nagar se, LB Nagar se, okay okay, yeh Outer Ring Road hai na Ma'am, Shamshabad ke paas. Haan, kam sa baad dete hain.",
+      "script": "Roman",
+      "swargaseema": "No",
+      "detected_language": "hinglish",
+      "detected_languages": [
+        "hinglish"
+      ],
+      "wer": null,
+      "script_mismatch": null,
+      "first_partial_ms": 1955.98,
+      "final_ms": 31143.18,
+      "error": null
+    }
+  ]
+}

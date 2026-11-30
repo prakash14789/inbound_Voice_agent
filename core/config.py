@@ -22,6 +22,7 @@ class TTSConfig(BaseModel):
     pace: float = 1.0
     pitch: float = 0.0
     loudness: float = 1.0
+    cancel_ms: int = 800
 
 
 class TurnConfig(BaseModel):
@@ -53,6 +54,14 @@ class TransportConfig(BaseModel):
     provider: str = "file_replay"
 
 
+class AudioConfig(BaseModel):
+    input_sample_rate: int = 8000
+    stt_sample_rate: int = 16000
+    output_sample_rate: int = 8000
+    ring_buffer_ms: int = 400
+    chunk_ms: int = 100
+
+
 class AgentConfig(BaseModel):
     stt: STTConfig
     tts: TTSConfig
@@ -61,6 +70,7 @@ class AgentConfig(BaseModel):
     retrieval: RetrievalConfig
     guard: GuardConfig
     transport: TransportConfig = TransportConfig()
+    audio: AudioConfig = AudioConfig()
 
 
 def load_config(path: str | Path) -> AgentConfig:

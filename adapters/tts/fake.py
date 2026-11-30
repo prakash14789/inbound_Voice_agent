@@ -14,10 +14,16 @@ class FakeTTS:
     def __init__(self, freq_hz: float = 440.0, chunk_ms: int = 100) -> None:
         self._freq_hz = freq_hz
         self._chunk_ms = chunk_ms
+        self._call_id: str | None = None
         self._voice_profile: VoiceProfile | None = None
         self._cancelled_turns: set[str] = set()
 
     async def open(self, call_id: str, voice_profile: VoiceProfile) -> None:
+        if self._voice_profile is not None and (
+            call_id != self._call_id or voice_profile != self._voice_profile
+        ):
+            raise RuntimeError("VoiceProfile is frozen for the whole call and cannot be changed.")
+        self._call_id = call_id
         self._voice_profile = voice_profile
 
     async def speak(self, turn_id: str, text: str) -> AsyncIterator[AudioChunk]:
@@ -41,4 +47,5 @@ class FakeTTS:
         self._cancelled_turns.add(turn_id)
 
     async def close(self) -> None:
+        self._call_id = None
         self._voice_profile = None

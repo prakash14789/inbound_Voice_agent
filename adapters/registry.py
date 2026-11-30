@@ -1,12 +1,15 @@
 from adapters.llm.fake import FakeLLM
 from adapters.stt.fake import FakeSTT
+from adapters.stt.sarvam import SarvamSTT
 from adapters.transport.file_replay import FileReplayTransport
 from adapters.tts.fake import FakeTTS
 from adapters.turn.fake import FakeTurnDetector
 from core.config import AgentConfig
+from core.ports import LLM, STT, TTS, TurnDetector
 
 STT_ADAPTERS: dict[str, type] = {
     "fake_stt": FakeSTT,
+    "sarvam_saaras": SarvamSTT,
 }
 
 TTS_ADAPTERS: dict[str, type] = {
@@ -32,22 +35,24 @@ def _lookup(registry: dict[str, type], name: str, kind: str) -> type:
     return registry[name]
 
 
-def create_stt(config: AgentConfig) -> FakeSTT:
+def create_stt(config: AgentConfig) -> STT:
     cls = _lookup(STT_ADAPTERS, config.stt.provider, "STT")
+    if cls is SarvamSTT:
+        return cls(config=config)
     return cls()
 
 
-def create_tts(config: AgentConfig) -> FakeTTS:
+def create_tts(config: AgentConfig) -> TTS:
     cls = _lookup(TTS_ADAPTERS, config.tts.provider, "TTS")
     return cls()
 
 
-def create_llm(config: AgentConfig) -> FakeLLM:
+def create_llm(config: AgentConfig) -> LLM:
     cls = _lookup(LLM_ADAPTERS, config.llm.provider, "LLM")
     return cls()
 
 
-def create_turn_detector(config: AgentConfig) -> FakeTurnDetector:
+def create_turn_detector(config: AgentConfig) -> TurnDetector:
     cls = _lookup(TURN_ADAPTERS, config.turn.detector, "TurnDetector")
     return cls()
 

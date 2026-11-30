@@ -1,0 +1,188 @@
+{
+  "provider": "sarvam_saaras",
+  "model": "saaras:v4",
+  "mode": "codemix",
+  "auto_lang": false,
+  "timestamp": "2026-11-30T08:36:26.036821+00:00",
+  "overall_wer": 0.0,
+  "domain_terms_total": 0,
+  "domain_terms_missed": 0,
+  "domain_term_error_rate": 0.0,
+  "per_language": {
+    "hi": {
+      "clips": 1,
+      "scored_clips": 0,
+      "wer": null,
+      "script_mismatches": 0,
+      "domain_terms_total": 0,
+      "domain_terms_missed": 0,
+      "domain_term_error_rate": 0.0,
+      "avg_first_partial_ms": 914.6,
+      "avg_final_ms": 30135.27
+    },
+    "hinglish": {
+      "clips": 3,
+      "scored_clips": 0,
+      "wer": null,
+      "script_mismatches": 3,
+      "domain_terms_total": 0,
+      "domain_terms_missed": 0,
+      "domain_term_error_rate": 0.0,
+      "avg_first_partial_ms": 1882.4,
+      "avg_final_ms": 31100.4
+    },
+    "te": {
+      "clips": 3,
+      "scored_clips": 0,
+      "wer": null,
+      "script_mismatches": 0,
+      "domain_terms_total": 0,
+      "domain_terms_missed": 0,
+      "domain_term_error_rate": 0.0,
+      "avg_first_partial_ms": 1333.92,
+      "avg_final_ms": 31037.9
+    }
+  },
+  "clips": [
+    {
+      "clip_id": "hi_01",
+      "language": "hi",
+      "duration_s": 414.5,
+      "qualitative": true,
+      "audio_path": "data/testsets/hi/hi_01.wav",
+      "reference": "हेलो मॉर्निंग। हेलो नमस्ते सर। हाँ हिंदी हिंदी बोलिए मेरे को, गुड मॉर्निंग। गुड मॉर्निंग सर। हिंदी बात करते? सर वन मिनट सर। चलिए सर। हेलो। हेलो सर वन मिनट सर। हेलो। हेलो गुड मॉर्निंग। सर गुड मॉर्निंग सर बोलिए सर। हाँ हिंदी आती न, हिंदी में बात करो न अपने। हाँ सर ओके सर। आपका नाम? सर राजकुमारी सर। राजकुमारी मैडम जी आपका ऑफिस कहाँ पर है? सर गचीबोवली सर बायोडायवर्सिटी अपोजिट। गचीबोवली, हम यहाँ से चारमीनार से आ रहे हैं तो मेट्रो ट्रेन आती न आपकी वहाँ पे? सर हाँ सर, आप ऑफिस विजिट करने के और साइट विजिट करने के? साइट भी ऑफिस भी, पहले ऑफिस जाना है मेरे को। ऑफिस कब तक आ जाते सर? अभी मैं पंद्रह मिनट में निकल रहा हूँ यहाँ से, आधे घंटे में निकलूँगा। गचीबोवली मेरे को आना है तो मेट्रो से आ सकता हूँ? हाँ मेट्रो से रायदुर्ग मेट्रो स्टेशन है सर। रायदुर्ग मेट्रो स्टेशन, अमीरपेट से चेंज करना पड़ता सर? हाँ अमीरपेट से चेंज करना पड़ता सर। अच्छा अमीरपेट से आगे रायदुर्ग बोलना है। हाँ रायदुर्ग सर, वहाँ से वॉकेबल है दस मिनट, बायोडायवर्सिटी सिग्नल रहता, ऑटो से जाना पड़ता सर दस रुपये से। अच्छा मेरे को प्लॉट के लिए आना है, पहले ऑफिस आके मिलूँगा। सर एक बार साइट विजिट कर लो सर, उधर सीनियर एग्जीक्यूटिव रहते सर, ऑफिस में आज कोई भी नहीं है, साइट में सीनियर एग्जीक्यूटिव रहता सर। सौ गज का है? सौ का नहीं है सर, 166 स्क्वायर यार्ड्स से स्टार्टिंग के लिए अप टू 500 भी अवेलेबल है। 160 का तो मैं ले सकता हूँ आसानी से, जमीन की सेफ्टी रहेगी न? यहाँ सर पूरा सेफ्टी है सर, इसमें एक गज का 11900 वेस्ट और ईस्ट 12900 है सर, 166 स्क्वायर यार्ड्स का प्लॉट कॉस्ट 19 लाख पड़ता सर स्टार्टिंग के लिए। सर पूरा पेपर डॉक्यूमेंट्स है सर, क्लियर टाइटल्स है सर, पूरा सिक्योरिटी सीसीटीवी कैमरा कंपाउंड वॉल, अदर पर्सन्स नॉट अलाउड सर, ओनली स्वर्गसीमा मेंबर्स। अच्छा हम चारमीनार से आएंगे तो कितनी दूर पड़ेगा? सर 50 से 60 किलोमीटर पड़ता सर, शादनगर आने के बाद बालानगर जंक्शन आता सर, बालानगर जंक्शन से राइट लेके अंदर एक किलोमीटर तिरुमलापुर विलेज आता, वह विलेज में विभवा और अमेया दोनों प्रोजेक्ट्स है सर। मैं अभी आपको लोकेशन डालता हूँ, कितने मेंबर्स आएंगे सर? हम मियाँ बीवी दोनों आएंगे, टू मेंबर्स ओनली। ठीक है सर अभी 10:30 को स्टार्ट करते, फर्स्ट 50000 बुकिंग करना पड़ता सर, रिमेनिंग 4 डेज में 25% मतलब 5 लाख डाउन पेमेंट और 1 मंथ में क्लियर करना पड़ता, लोन भी है आईसीआईसीआई बैंक से। राजकुमारी मैडम मैं अभी थोड़ी देर में कॉल करता हूँ।",
+      "hypothesis": "Hello. Hello. Good morning. Hello नमस्ते sir. हाँ हिंदी हिंदी बोलिए मेरेको good morning. Good morning sir. हिंदी बात करते हैं आप? Sir, one minute sir. बस, यही तो है। Hello sir, one minute sir.",
+      "script": "Devanagari+Roman",
+      "swargaseema": "No",
+      "detected_language": "hi",
+      "detected_languages": [
+        "hi"
+      ],
+      "wer": null,
+      "script_mismatch": null,
+      "first_partial_ms": 914.6,
+      "final_ms": 30135.27,
+      "error": null
+    },
+    {
+      "clip_id": "hinglish_01",
+      "language": "hinglish",
+      "duration_s": 63.07,
+      "qualitative": true,
+      "audio_path": "data/testsets/hinglish/hinglish_01.wav",
+      "reference": "Hello assalamu alaikum. Sir namaste sir, Swargaseema office se baat kar rahi hoon sir. Kahan se baat kar rahe? Swargaseema office se, ye toh Shadnagar ke liye. Baat kariye, assalamu alaikum. Hello madam namaste madam. Sir toh hamara baat hua madam khali zameen ke baare mein Shadnagar ke paas, kuch interested hain madam site visit karne ke liye? Amount kya hai uska? Madam abhi toh 150 square yards hai toh aapko 18 lakhs padega madam. Abhi toh offer chal rahi hai madam, ek gaz pe 500 discount de rahe hain madam, year ending offer, toh aapko 1 lakh tak ka discount aata hai madam. Nahi madam amount bahut zyada hai na. Matlab aap kitne budget mein dekh rahe hain madam? Nahi, bahut kam hai budget hamara. Matlab 10 to 15 lakhs mein dekh rahe hain madam? Nahi aur kam mein hai ma'am budget, itna toh nahi hai ji. Achha theek hai madam, kuch plans hai toh call back kar doongi madam. Okay theek hai, thank you ma'am.",
+      "hypothesis": "Hello. Hello, Assalam Walekum. Sir, नमस्ते sir. स्वर्गसीमा office से बात कर रही हूँ sir. कहाँ से बात कर रहे हैं? स्वर्गसीमा office से। ये तो शादनगर के लिए। अच्छा, बात करिए, बात करिए। Assalam-o-Alaikum. Hello Madam, नमस्ते Madam. जी। जी Sir, तो हमको बात हुआ Madam खाली जमीन बारे में। Shadnagar के पास। कुछ interested है Madam site visit करने के लिए? Amount क्या है आपका? अ Madam अभी तो 150 square yards है तो आप?",
+      "script": "Devanagari+Roman",
+      "swargaseema": "Yes (स्वर्गसीमा)",
+      "detected_language": "hinglish",
+      "detected_languages": [
+        "hinglish"
+      ],
+      "wer": null,
+      "script_mismatch": "expected Roman script, got Devanagari+Roman",
+      "first_partial_ms": 1622.44,
+      "final_ms": 31068.66,
+      "error": null
+    },
+    {
+      "clip_id": "hinglish_02",
+      "language": "hinglish",
+      "duration_s": 156.31,
+      "qualitative": true,
+      "audio_path": "data/testsets/hinglish/hinglish_02.wav",
+      "reference": "Hello ji namaste ji, Swargaseema office se baat kar rahi hoon. Baad mein ham toh call pe baat kiya tha na WhatsApp pe details bhej diya. Ek minute baat kariye madam zara. Assalamu alaikum, hello madam namaste madam. Maine sir se baat kiya tha madam pehle open plot ke liye, details bhi WhatsApp pe bhej diya, sir toh site visit plan kare toh bole. Weekend hai na madam abhi, toh kuch plans hai madam site visit karne ke? Kahan pe hai ye? Madam ye toh Shadnagar ke paas madam, Shadnagar se 20 kilometer aata hai madam. Achha Shadnagar se 20 kilometer, toh aabadi kuch hai wahan pe? Nahi samajh ke aayi madam. Matlab develop ho raha wahan pe? Haan madam ho gaya, 90% development ho gaya madam abhi venture pe. Aapko around mein compound wall bhi aa gaya, entrance gate hai, 24 by 7 security guard milte, venture pe aapko BT roads bhi daal diya 33, 40 and 60 BT roads entrance mein hai, avenue plantations bhi ho gaya, solar system lights bhi ho gaya, footpath tiles poora ho gaya madam 90% of development. Aap abhi plots buy kare toh future mein aapko achha rates bhi aate madam, 100% clear title hai madam. Kab jaana hai madam? Aapka interest hai toh kal plan karte madam Saturday, kyunki LRS aur customers bhi aate madam weekend pe na. Toh iska amount kya hai madam? Ji abhi toh ek hi gaz 11900 hai madam, 166 square yards se milte madam gaz toh woh aapko 19 lakhs 83000 padega madam abhi. Theek hai main baat karke dekhoongi phir aapko bolti hoon. Haan theek hai madam, kal aapko planning hai toh confirm karo madam shaam ke liye, thank you.",
+      "hypothesis": "Hello. Hello. जी नमस्ते जी, स्वर्गसीमा office से बात कर रही हूँ। जी जी। जी, बाद में हम तो call पर बात किया जाएगा, WhatsApp में नहीं। एक एक मिनट बात करिए madam ज़रा। हाँ जी हाँ। चांगले की। हाँ Madam, नमस्ते Madam. मेरे तो Sir से बात किया था Madam पहले मतलब open plot के लिए। details भी WhatsApp में दे दिया sir तो side से plan",
+      "script": "Devanagari+Roman",
+      "swargaseema": "Yes (स्वर्गसीमा)",
+      "detected_language": "hinglish",
+      "detected_languages": [
+        "hinglish"
+      ],
+      "wer": null,
+      "script_mismatch": "expected Roman script, got Devanagari+Roman",
+      "first_partial_ms": 2283.19,
+      "final_ms": 31002.23,
+      "error": null
+    },
+    {
+      "clip_id": "hinglish_03",
+      "language": "hinglish",
+      "duration_s": 178.13,
+      "qualitative": true,
+      "audio_path": "data/testsets/hinglish/hinglish_03.wav",
+      "reference": "Hello madam, ye kidhar ke aas paas hai madam? Actually ye Bangalore highway pe hai ma'am, Shadnagar cross karne ke baad Balanagar junction se right lena ma'am, Thirumalapur area mein hai project. Balanagar? Ji Balanagar, aap kahan se bol rahi hain ma'am? LB Nagar se. Ye Outer Ring Road hai na ma'am Shamshabad ke paas, Shamshabad Outer Ring Road se exit number 16 leke Bangalore highway pe jaana ma'am, Shadnagar cross karte hi Balanagar junction se right lane pe Thirumalapur area mein hai ma'am project. Yahan se kitna doori hai? Shamshabad se toh 50 kilometers rahega ma'am, airport se 50 kilometer rahega. Ye 78 acres venture hai ma'am, fully gated community venture, isme na hum Breathing is my Birthright concept se villas construct kar rahe hain ma'am, jisme ki 33% construction ke liye denge baaki 67% mein hum plantations denge ma'am, vegetables, fruits, flower plantations rahenge, compound wall rahega, spacious house bhi rahega, open kitchen hall one bedroom attached washroom rahega aur saari facilities water connection, electricity, underground drainage system, avenue plantations, BT roads ye saare rahenge aur amenities bhi hum bahut saare develop kar rahe hain ma'am. Rate kya hai iska? Per square yard plot ka price ma'am 11900 west facing ke liye, east facing 12900 ma'am. Aur year end offer bhi chal raha hai 500 discount rahega aapko per square yard. Aap normally kitne square yard mein plan kar rahe hain ma'am? 200. 200 ka around 23 lakhs padega ma'am. Theek hai main baat karke ghar mein dekhti hoon poochti hoon. Okay aapka naam? Sushma. Sushma ma'am mera naam Rehana hai ma'am, WhatsApp pe kuch details share karungi, pricing aur villas ka photo bhejungi, agar koi doubts hai toh call back karein ma'am, thank you.",
+      "hypothesis": "Hello. हाँ। Madam. ये किधर class है madam? Actually ये Bangalore Highway पे है ma'am. Shadnagar cross करने के बाद Balanagar Junction से right लेना ma'am. Thirumalapur area में है project. बालानगर जी बालानगर आप कहाँ से बोल रही हैं Ma'am? LB Nagar से, LB Nagar से, okay okay. ये Outer Ring Road है ना Ma'am, Shamshabad के पास? हाँ कम से कम दे देंगे।",
+      "script": "Devanagari+Roman",
+      "swargaseema": "No",
+      "detected_language": "hinglish",
+      "detected_languages": [
+        "hinglish"
+      ],
+      "wer": null,
+      "script_mismatch": "expected Roman script, got Devanagari+Roman",
+      "first_partial_ms": 1741.58,
+      "final_ms": 31230.31,
+      "error": null
+    },
+    {
+      "clip_id": "te_01",
+      "language": "te",
+      "duration_s": 58.97,
+      "qualitative": true,
+      "audio_path": "data/testsets/te/te_01.wav",
+      "reference": "హలో సర్ నమస్తే అండి. సర్ చెప్పండి సర్. అర్థం కాలేదండి. సర్ ఇది రియల్ ఎస్టేట్ కంపెనీ సర్ స్వర్గసీమ శాండల్వుడ్ ఫామ్స్ అండి. యా ఇన్వెస్ట్మెంట్ పర్పస్ గురించి ఎంక్వైరీ చేశారు కదా సర్. అవును సర్. సర్ యాక్చువల్లీ ఏంటంటే గనక షాద్ నగర్ టౌన్ దాటగానే మనకు బాలానగర్ జంక్షన్ ఉంటుంది. ఆ బాలానగర్ జంక్షన్ నుంచి రైట్ సైడ్ ఎనిమిది కిలోమీటర్లు వెళ్తే తిరుమలాపూర్ ఏరియాకి దగ్గరగా ఉంటుందండి. సరే సర్. యా ఏదైనా ప్లానింగ్ ఉందండి? చెప్తానండి మా ఫ్యామిలీని అడిగి. ఓకే మీ పేరు తెలుసుకోవచ్చా సర్ నేను? సరే. ఎప్పుడు కాల్ బ్యాక్ చేయమంటారు సర్? సరే. హలో.",
+      "hypothesis": "Hello. Hello sir, నమస్తే అండి. అవుతుంది. Sir చెప్పండి Sir. అన్నీ message పెట్టారు కదా, చేశాను. అర్థం కాలేదండి. Sir ఇది real estate company sir స్వర్గసీమ Sandalwood Farms అండి. యా, investment purpose గురించి enquiry చేశారు కచ్చి. ఆ సరే. Yes సార్. అసలు ఏందంటే గనక షాద్ నగర్.",
+      "script": "Telugu+Roman",
+      "swargaseema": "Yes (స్వర్గసీమ)",
+      "detected_language": "te",
+      "detected_languages": [
+        "te"
+      ],
+      "wer": null,
+      "script_mismatch": null,
+      "first_partial_ms": 1520.78,
+      "final_ms": 31125.09,
+      "error": null
+    },
+    {
+      "clip_id": "te_02",
+      "language": "te",
+      "duration_s": 99.36,
+      "qualitative": true,
+      "audio_path": "data/testsets/te/te_02.wav",
+      "reference": "హలో సర్ నమస్తే అండి. సర్ నమస్తే సర్ స్వర్గసీమ ఆఫీస్ నుంచి మాట్లాడుతున్నాము. స్వర్గసీమ రియల్ ఎస్టేట్ కంపెనీ అండి. సర్ బోలియే అండి స్వర్గసీమ కంపెనీ సర్ ఇన్వెస్ట్మెంట్ కో ఇంట్రెస్ట్ హే నా సర్ ఆప్కో? హలో సర్ నమస్తే అండి స్వర్గసీమ ఆఫీస్ నుంచి మాట్లాడుతున్నాను. आप हिंदी बोलिए या तो फिर इंग्लिश में बोलिए। जी सर ये ओपन प्लॉट्स के बारे में डिस्कस कर रहे थे न सर। I don't know, I am not interested. राजप्रसाद गारु लेरा अंडी? No, I am not interested.",
+      "hypothesis": "Hello. Sir, నమస్తే అండి. స్వర్గసీమ. Sir, నమస్తే Sir. స్వర్గసీమ office నుంచి మాట్లాడుతున్నాము. స్వర్గసీమ Real Estate Company అండి. number ఇయ్యి sir. Okay. ఆ. సరే, బోలియండి.",
+      "script": "Telugu+Roman",
+      "swargaseema": "Yes (స్వర్గసీమ)",
+      "detected_language": "te",
+      "detected_languages": [
+        "te"
+      ],
+      "wer": null,
+      "script_mismatch": null,
+      "first_partial_ms": 1622.75,
+      "final_ms": 30988.89,
+      "error": null
+    },
+    {
+      "clip_id": "te_03",
+      "language": "te",
+      "duration_s": 34.06,
+      "qualitative": true,
+      "audio_path": "data/testsets/te/te_03.wav",
+      "reference": "Your call has been forwarded to voicemail, the person you are trying to reach is not available. హలో మేడమ్ గుడ్ ఆఫ్టర్నూన్ మేడమ్ స్వర్గసీమ ఆఫీస్ నుంచి మాట్లాడుతున్నాను. ఆ మేడమ్ వాట్సాప్ లో డీటెయిల్స్ షేర్ చేశాము మేడమ్. अभी मैंने देखा नहीं थोड़ी देर में बात करती हूँ। ఓకే అండి థాంక్యూ.",
+      "hypothesis": "Your call has been forwarded to voicemail. The person you're trying to reach is not available. Hello. ఆ. Hello. Hello Madam, Good afternoon Madam. స్వర్గసీమ office నుంచి మాట్లాడుతున్నాను. ఆ. హా Ma'am, ఇప్పుడు WhatsApp-ఏ కిది share చేస్తాను Ma'am. అవును, నేను చెక్ చేశాను. నేను మీతో కొంచెం సేపట్లో మాట్లాడతాను.",
+      "script": "Telugu+Roman",
+      "swargaseema": "Yes (స్వర్గసీమ)",
+      "detected_language": "te",
+      "detected_languages": [
+        "te"
+      ],
+      "wer": null,
+      "script_mismatch": null,
+      "first_partial_ms": 858.24,
+      "final_ms": 30999.71,
+      "error": null
+    }
+  ]
+}

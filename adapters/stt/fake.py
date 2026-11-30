@@ -35,13 +35,22 @@ class FakeSTT:
         self._simulate_timeout = simulate_timeout
         self._low_confidence = low_confidence
         self._opened = False
+        self._ended = False
 
     async def open(self, call_id: str, vocab: list[str], lang_hint: LanguageCode | None) -> None:
         self._opened = True
+        self._ended = False
 
     async def send_audio(self, pcm: bytes) -> None:
         if not self._opened:
             raise RuntimeError("FakeSTT must be opened before sending audio.")
+        if self._ended:
+            raise RuntimeError("FakeSTT cannot receive audio after end_audio().")
+
+    async def end_audio(self) -> None:
+        if not self._opened:
+            raise RuntimeError("FakeSTT must be opened before calling end_audio.")
+        self._ended = True
 
     async def results(self) -> AsyncIterator[Transcript]:
         if self._simulate_timeout:

@@ -1,0 +1,62 @@
+stt:
+  provider: sarvam_saaras
+  model: saaras:v4
+  mode: codemix
+  vocab_file: vocab/domain_terms.txt
+  ws_url: wss://api.sarvam.ai/speech-to-text-realtime/ws
+  stream_type: fast
+  endpointing: vad
+  encoding: linear16
+  threshold: 0.3
+  prefix_padding_ms: 300
+  min_speech_duration_ms: 250
+  return_timestamps: false
+  connect_timeout_s: 10.0
+  recv_timeout_s: 30.0
+  max_frame_bytes: 16000
+  max_keyterms: 50
+  max_keyterm_chars: 64
+
+tts:
+  # TODO(Step 5): replace with verified Bulbul settings from docs/vendors.md
+  provider: fake_tts
+  model: fake-tts-v1
+  speaker_id: fake-speaker
+  language: hi
+  sample_rate: 8000
+  pace: 1.0
+  pitch: 0.0
+  loudness: 1.0
+  cancel_ms: 800
+
+turn:
+  detector: fake_turn
+  silence_ms: 500
+  min_words_to_interrupt: 1
+  backchannel_list: vocab/backchannels.txt
+  resume_after_false_alarm_ms: 1500
+
+llm:
+  # TODO(Step 6): replace with chosen LLM provider and model
+  provider: fake_llm
+  model: fake-llm-v1
+  max_tokens: 120
+  temperature: 0.1
+
+retrieval:
+  facts_db: memory
+  min_score: 0.65
+
+guard:
+  numeric_check: true
+  max_regenerations: 1
+
+transport:
+  provider: file_replay
+
+audio:
+  input_sample_rate: 8000
+  stt_sample_rate: 16000
+  output_sample_rate: 8000
+  ring_buffer_ms: 400
+  chunk_ms: 100

@@ -13,6 +13,7 @@ tts:
   pace: 1.0
   pitch: 0.0
   loudness: 1.0
+  cancel_ms: 800
 
 turn:
   detector: fake_turn
@@ -37,3 +38,10 @@ guard:
 
 transport:
   provider: file_replay
+
+audio:
+  input_sample_rate: 8000
+  stt_sample_rate: 16000
+  output_sample_rate: 8000
+  ring_buffer_ms: 400
+  chunk_ms: 100
